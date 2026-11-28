@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T15:27:26.137315-04:00",
+  "generado": "2026-11-28T15:37:16.111176-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -309868,6 +309868,20 @@
       "fecha": "2026-11-28",
       "hora": "2:55PM",
       "hora_scrapeo": "2026-11-28 15:07:12"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "New York Tarde",
+      "img": "https://www.tusnumerosrd.com/images/loterias/new_york.svg",
+      "numeros": [
+        "57",
+        "68",
+        "12"
+      ],
+      "fecha_original": "28 noviembre",
+      "fecha": "2026-11-28",
+      "hora": "3:25PM",
+      "hora_scrapeo": "2026-11-28 15:37:15"
     }
   ]
 }
