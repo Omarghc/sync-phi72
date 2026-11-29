@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T19:07:19.463843-04:00",
+  "generado": "2026-11-29T19:18:35.413600-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -310428,6 +310428,20 @@
       "fecha": "2026-11-29",
       "hora": "6:55PM",
       "hora_scrapeo": "2026-11-29 19:07:19"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "La Primera Noche",
+      "img": "",
+      "numeros": [
+        "30",
+        "40",
+        "78"
+      ],
+      "fecha_original": "29 noviembre",
+      "fecha": "2026-11-29",
+      "hora": "6:55PM",
+      "hora_scrapeo": "2026-11-29 19:18:35"
     }
   ]
 }
