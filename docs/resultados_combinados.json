@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T20:00:58.732980-04:00",
+  "generado": "2026-11-28T20:07:25.038083-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -309994,6 +309994,34 @@
       "fecha": "2026-11-28",
       "hora": "7:55PM",
       "hora_scrapeo": "2026-11-28 20:00:58"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteka Noche",
+      "img": "",
+      "numeros": [
+        "92",
+        "38",
+        "92"
+      ],
+      "fecha_original": "28 noviembre",
+      "fecha": "2026-11-28",
+      "hora": "7:55PM",
+      "hora_scrapeo": "2026-11-28 20:07:24"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Real Noche 8PM",
+      "img": "",
+      "numeros": [
+        "37",
+        "22",
+        "40"
+      ],
+      "fecha_original": "28 noviembre",
+      "fecha": "2026-11-28",
+      "hora": "7:55PM",
+      "hora_scrapeo": "2026-11-28 20:07:24"
     }
   ]
 }
