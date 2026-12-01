@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T14:38:34.047277-04:00",
+  "generado": "2026-12-01T14:48:49.681536-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -311212,6 +311212,20 @@
       "fecha": "2026-12-01",
       "hora": "1:55PM",
       "hora_scrapeo": "2026-12-01 14:09:16"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteria Florida Tarde",
+      "img": "https://www.tusnumerosrd.com/images/loterias/florida.svg",
+      "numeros": [
+        "03",
+        "38",
+        "54"
+      ],
+      "fecha_original": "01 diciembre",
+      "fecha": "2026-12-01",
+      "hora": "2:25PM",
+      "hora_scrapeo": "2026-12-01 14:48:49"
     }
   ]
 }
