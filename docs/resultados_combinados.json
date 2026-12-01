@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T14:48:49.681536-04:00",
+  "generado": "2026-12-01T14:58:27.896579-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -311226,6 +311226,20 @@
       "fecha": "2026-12-01",
       "hora": "2:25PM",
       "hora_scrapeo": "2026-12-01 14:48:49"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteria Nacional Tarde (gana mas)",
+      "img": "https://www.tusnumerosrd.com/images/loterias/nacional.svg",
+      "numeros": [
+        "91",
+        "25",
+        "92"
+      ],
+      "fecha_original": "01 diciembre",
+      "fecha": "2026-12-01",
+      "hora": "2:25PM",
+      "hora_scrapeo": "2026-12-01 14:58:27"
     }
   ]
 }
