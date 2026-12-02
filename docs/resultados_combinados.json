@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T20:57:15.784729-04:00",
+  "generado": "2026-12-01T21:07:15.511053-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -311422,6 +311422,20 @@
       "fecha": "2026-12-01",
       "hora": "7:55PM",
       "hora_scrapeo": "2026-12-01 20:08:33"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Leidsa Noche",
+      "img": "",
+      "numeros": [
+        "61",
+        "02",
+        "24"
+      ],
+      "fecha_original": "01 diciembre",
+      "fecha": "2026-12-01",
+      "hora": "8:50PM",
+      "hora_scrapeo": "2026-12-01 21:07:15"
     }
   ]
 }
