@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-03T15:27:41.847277-04:00",
+  "generado": "2026-12-03T15:39:14.872997-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -312178,6 +312178,20 @@
       "fecha": "2026-12-03",
       "hora": "2:55PM",
       "hora_scrapeo": "2026-12-03 15:15:17"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "New York Tarde",
+      "img": "https://www.tusnumerosrd.com/images/loterias/new_york.svg",
+      "numeros": [
+        "12",
+        "08",
+        "52"
+      ],
+      "fecha_original": "03 diciembre",
+      "fecha": "2026-12-03",
+      "hora": "3:25PM",
+      "hora_scrapeo": "2026-12-03 15:39:14"
     }
   ]
 }
