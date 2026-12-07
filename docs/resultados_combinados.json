@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T19:06:53.564319-04:00",
+  "generado": "2026-12-07T19:21:59.927438-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -314122,6 +314122,20 @@
       "fecha": "2026-12-07",
       "hora": "6:55PM",
       "hora_scrapeo": "2026-12-07 19:06:53"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "La Primera Noche",
+      "img": "",
+      "numeros": [
+        "10",
+        "88",
+        "24"
+      ],
+      "fecha_original": "07 diciembre",
+      "fecha": "2026-12-07",
+      "hora": "6:55PM",
+      "hora_scrapeo": "2026-12-07 19:21:59"
     }
   ]
 }
