@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T19:59:28.860399-04:00",
+  "generado": "2026-12-07T20:09:52.281028-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -314150,6 +314150,62 @@
       "fecha": "2026-12-07",
       "hora": "7:25PM",
       "hora_scrapeo": "2026-12-07 19:38:59"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Georgia Tarde 7pm",
+      "img": "",
+      "numeros": [
+        "82",
+        "61",
+        "25"
+      ],
+      "fecha_original": "07 diciembre",
+      "fecha": "2026-12-07",
+      "hora": "7:50PM",
+      "hora_scrapeo": "2026-12-07 20:09:51"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteka Noche",
+      "img": "",
+      "numeros": [
+        "00",
+        "36",
+        "41"
+      ],
+      "fecha_original": "07 diciembre",
+      "fecha": "2026-12-07",
+      "hora": "7:55PM",
+      "hora_scrapeo": "2026-12-07 20:09:51"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Real Noche 8PM",
+      "img": "",
+      "numeros": [
+        "35",
+        "36",
+        "07"
+      ],
+      "fecha_original": "07 diciembre",
+      "fecha": "2026-12-07",
+      "hora": "7:55PM",
+      "hora_scrapeo": "2026-12-07 20:09:51"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Noche 8PM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "41",
+        "87",
+        "59"
+      ],
+      "fecha_original": "07 diciembre",
+      "fecha": "2026-12-07",
+      "hora": "7:55PM",
+      "hora_scrapeo": "2026-12-07 20:09:51"
     }
   ]
 }
