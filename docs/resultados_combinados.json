@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T20:57:55.925229-04:00",
+  "generado": "2026-12-09T21:07:31.343101-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -315130,6 +315130,34 @@
       "fecha": "2026-12-09",
       "hora": "7:55PM",
       "hora_scrapeo": "2026-12-09 20:19:03"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Noche 9:00PM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "83",
+        "84",
+        "99"
+      ],
+      "fecha_original": "09 diciembre",
+      "fecha": "2026-12-09",
+      "hora": "8:55PM",
+      "hora_scrapeo": "2026-12-09 21:07:31"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Leidsa Noche",
+      "img": "",
+      "numeros": [
+        "24",
+        "96",
+        "04"
+      ],
+      "fecha_original": "09 diciembre",
+      "fecha": "2026-12-09",
+      "hora": "8:50PM",
+      "hora_scrapeo": "2026-12-09 21:07:31"
     }
   ]
 }
