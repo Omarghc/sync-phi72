@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T12:09:31.843145-04:00",
+  "generado": "2026-12-10T12:19:24.229227-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -315284,6 +315284,20 @@
       "fecha": "2026-12-10",
       "hora": "11:55AM",
       "hora_scrapeo": "2026-12-10 12:09:31"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "La Primera Tarde",
+      "img": "",
+      "numeros": [
+        "65",
+        "03",
+        "58"
+      ],
+      "fecha_original": "10 diciembre",
+      "fecha": "2026-12-10",
+      "hora": "11:55AM",
+      "hora_scrapeo": "2026-12-10 12:19:24"
     }
   ]
 }
