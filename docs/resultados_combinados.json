@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T20:06:41.166144-04:00",
+  "generado": "2026-12-14T20:12:57.133237-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -317411,6 +317411,20 @@
       "fecha": "2026-12-14",
       "hora": "7:55PM",
       "hora_scrapeo": "2026-12-14 20:06:40"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteka Noche",
+      "img": "",
+      "numeros": [
+        "43",
+        "93",
+        "68"
+      ],
+      "fecha_original": "14 diciembre",
+      "fecha": "2026-12-14",
+      "hora": "7:55PM",
+      "hora_scrapeo": "2026-12-14 20:12:56"
     }
   ]
 }
