@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T13:57:29.913089-04:00",
+  "generado": "2026-12-15T14:08:18.063717-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -317677,6 +317677,20 @@
       "fecha": "2026-12-15",
       "hora": "1:25PM",
       "hora_scrapeo": "2026-12-15 13:37:40"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Tarde 2PM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "39",
+        "94",
+        "84"
+      ],
+      "fecha_original": "15 diciembre",
+      "fecha": "2026-12-15",
+      "hora": "1:55PM",
+      "hora_scrapeo": "2026-12-15 14:08:17"
     }
   ]
 }
