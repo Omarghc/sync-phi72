@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T13:27:14.022508-04:00",
+  "generado": "2026-12-20T13:38:43.128473-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -319973,6 +319973,20 @@
       "fecha": "2026-12-20",
       "hora": "12:55PM",
       "hora_scrapeo": "2026-12-20 13:27:13"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteka Tarde 1:30PM",
+      "img": "",
+      "numeros": [
+        "81",
+        "78",
+        "93"
+      ],
+      "fecha_original": "20 diciembre",
+      "fecha": "2026-12-20",
+      "hora": "1:25PM",
+      "hora_scrapeo": "2026-12-20 13:38:42"
     }
   ]
 }
