@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T21:00:06.495150-04:00",
+  "generado": "2026-12-20T21:09:37.003029-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -320225,6 +320225,34 @@
       "fecha": "2026-12-20",
       "hora": "7:55PM",
       "hora_scrapeo": "2026-12-20 20:09:44"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "La Suerte noche",
+      "img": "",
+      "numeros": [
+        "34",
+        "82",
+        "44"
+      ],
+      "fecha_original": "20 diciembre",
+      "fecha": "2026-12-20",
+      "hora": "8:50PM",
+      "hora_scrapeo": "2026-12-20 21:09:36"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Noche 9:00PM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "18",
+        "28",
+        "11"
+      ],
+      "fecha_original": "20 diciembre",
+      "fecha": "2026-12-20",
+      "hora": "8:55PM",
+      "hora_scrapeo": "2026-12-20 21:09:36"
     }
   ]
 }
