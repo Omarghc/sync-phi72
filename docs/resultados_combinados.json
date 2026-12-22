@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T20:08:27.752752-04:00",
+  "generado": "2026-12-21T20:23:26.479223-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -320645,6 +320645,34 @@
       "fecha": "2026-12-21",
       "hora": "7:55PM",
       "hora_scrapeo": "2026-12-21 20:08:27"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Georgia Tarde 7pm",
+      "img": "",
+      "numeros": [
+        "22",
+        "98",
+        "10"
+      ],
+      "fecha_original": "21 diciembre",
+      "fecha": "2026-12-21",
+      "hora": "7:50PM",
+      "hora_scrapeo": "2026-12-21 20:23:26"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteka Noche",
+      "img": "",
+      "numeros": [
+        "89",
+        "01",
+        "88"
+      ],
+      "fecha_original": "21 diciembre",
+      "fecha": "2026-12-21",
+      "hora": "7:55PM",
+      "hora_scrapeo": "2026-12-21 20:23:26"
     }
   ]
 }
