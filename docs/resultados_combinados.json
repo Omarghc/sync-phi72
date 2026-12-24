@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T12:26:18.985769-04:00",
+  "generado": "2026-12-24T12:37:52.664205-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -321778,6 +321778,34 @@
       "fecha": "2026-12-24",
       "hora": "11:55AM",
       "hora_scrapeo": "2026-12-24 12:16:36"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "King lottery Medio Dia",
+      "img": "",
+      "numeros": [
+        "18",
+        "21",
+        "89"
+      ],
+      "fecha_original": "24 diciembre",
+      "fecha": "2026-12-24",
+      "hora": "12:25PM",
+      "hora_scrapeo": "2026-12-24 12:37:52"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "La Suerte Medio Dia",
+      "img": "",
+      "numeros": [
+        "13",
+        "25",
+        "22"
+      ],
+      "fecha_original": "24 diciembre",
+      "fecha": "2026-12-24",
+      "hora": "12:25PM",
+      "hora_scrapeo": "2026-12-24 12:37:52"
     }
   ]
 }
