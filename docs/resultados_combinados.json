@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T20:59:00.645460-04:00",
+  "generado": "2026-12-23T21:09:04.818999-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -321596,6 +321596,48 @@
       "fecha": "2026-12-23",
       "hora": "7:55PM",
       "hora_scrapeo": "2026-12-23 20:10:20"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Leidsa Noche",
+      "img": "",
+      "numeros": [
+        "65",
+        "87",
+        "07"
+      ],
+      "fecha_original": "23 diciembre",
+      "fecha": "2026-12-23",
+      "hora": "8:50PM",
+      "hora_scrapeo": "2026-12-23 21:09:04"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Noche 9:00PM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "13",
+        "94",
+        "52"
+      ],
+      "fecha_original": "23 diciembre",
+      "fecha": "2026-12-23",
+      "hora": "8:55PM",
+      "hora_scrapeo": "2026-12-23 21:09:04"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteria Nacional Noche",
+      "img": "https://www.tusnumerosrd.com/images/loterias/nacional.svg",
+      "numeros": [
+        "70",
+        "73",
+        "50"
+      ],
+      "fecha_original": "23 diciembre",
+      "fecha": "2026-12-23",
+      "hora": "8:50PM",
+      "hora_scrapeo": "2026-12-23 21:09:04"
     }
   ]
 }
