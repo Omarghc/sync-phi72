@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T11:58:57.180550-04:00",
+  "generado": "2026-12-24T12:07:47.568476-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -321736,6 +321736,34 @@
       "fecha": "2026-12-24",
       "hora": "10:55AM",
       "hora_scrapeo": "2026-12-24 11:08:55"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Medio Dia 12PM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "54",
+        "47",
+        "85"
+      ],
+      "fecha_original": "24 diciembre",
+      "fecha": "2026-12-24",
+      "hora": "11:55AM",
+      "hora_scrapeo": "2026-12-24 12:07:47"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Lotedom",
+      "img": "",
+      "numeros": [
+        "91",
+        "27",
+        "68"
+      ],
+      "fecha_original": "24 diciembre",
+      "fecha": "2026-12-24",
+      "hora": "11:55AM",
+      "hora_scrapeo": "2026-12-24 12:07:47"
     }
   ]
 }
