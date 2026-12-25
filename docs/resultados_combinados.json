@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T23:57:43.540439-04:00",
+  "generado": "2026-12-25T13:36:21.634700-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -321974,6 +321974,48 @@
       "fecha": "2026-12-24",
       "hora": "5:50PM",
       "hora_scrapeo": "2026-12-24 18:08:54"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteria Real Tarde",
+      "img": "",
+      "numeros": [
+        "34",
+        "87",
+        "03"
+      ],
+      "fecha_original": "25 diciembre",
+      "fecha": "2026-12-25",
+      "hora": "12:55PM",
+      "hora_scrapeo": "2026-12-25 13:36:21"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "La Primera Tarde",
+      "img": "",
+      "numeros": [
+        "30",
+        "55",
+        "17"
+      ],
+      "fecha_original": "25 diciembre",
+      "fecha": "2026-12-25",
+      "hora": "11:55AM",
+      "hora_scrapeo": "2026-12-25 13:36:21"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Lotedom",
+      "img": "",
+      "numeros": [
+        "59",
+        "02",
+        "32"
+      ],
+      "fecha_original": "25 diciembre",
+      "fecha": "2026-12-25",
+      "hora": "11:55AM",
+      "hora_scrapeo": "2026-12-25 13:36:21"
     }
   ]
 }
