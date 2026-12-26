@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T12:38:02.166544-04:00",
+  "generado": "2026-12-26T12:47:51.418813-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -322170,6 +322170,20 @@
       "fecha": "2026-12-26",
       "hora": "11:55AM",
       "hora_scrapeo": "2026-12-26 12:17:45"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "La Suerte Medio Dia",
+      "img": "",
+      "numeros": [
+        "28",
+        "86",
+        "04"
+      ],
+      "fecha_original": "26 diciembre",
+      "fecha": "2026-12-26",
+      "hora": "12:25PM",
+      "hora_scrapeo": "2026-12-26 12:47:51"
     }
   ]
 }
