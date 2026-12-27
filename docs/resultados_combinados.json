@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T12:29:03.861844-04:00",
+  "generado": "2026-12-27T12:38:04.110842-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -322604,6 +322604,20 @@
       "fecha": "2026-12-27",
       "hora": "11:55AM",
       "hora_scrapeo": "2026-12-27 12:10:19"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "King lottery Medio Dia",
+      "img": "",
+      "numeros": [
+        "78",
+        "41",
+        "21"
+      ],
+      "fecha_original": "27 diciembre",
+      "fecha": "2026-12-27",
+      "hora": "12:25PM",
+      "hora_scrapeo": "2026-12-27 12:38:03"
     }
   ]
 }
