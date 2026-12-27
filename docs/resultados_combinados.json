@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T18:06:26.299694-04:00",
+  "generado": "2026-12-27T18:17:52.616172-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -322800,6 +322800,20 @@
       "fecha": "2026-12-27",
       "hora": "5:55PM",
       "hora_scrapeo": "2026-12-27 18:06:26"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteria Nacional Noche",
+      "img": "https://www.tusnumerosrd.com/images/loterias/nacional.svg",
+      "numeros": [
+        "66",
+        "35",
+        "73"
+      ],
+      "fecha_original": "27 diciembre",
+      "fecha": "2026-12-27",
+      "hora": "5:55PM",
+      "hora_scrapeo": "2026-12-27 18:17:52"
     }
   ]
 }
