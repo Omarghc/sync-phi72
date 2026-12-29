@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T22:07:42.396685-04:00",
+  "generado": "2026-12-28T22:19:26.750187-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -323402,6 +323402,34 @@
       "fecha": "2026-12-28",
       "hora": "8:50PM",
       "hora_scrapeo": "2026-12-28 21:08:31"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Lotedom Noche 10PM",
+      "img": "",
+      "numeros": [
+        "30",
+        "53",
+        "91"
+      ],
+      "fecha_original": "28 diciembre",
+      "fecha": "2026-12-28",
+      "hora": "9:55PM",
+      "hora_scrapeo": "2026-12-28 22:19:26"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Noche 10PM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "69",
+        "26",
+        "84"
+      ],
+      "fecha_original": "28 diciembre",
+      "fecha": "2026-12-28",
+      "hora": "9:55PM",
+      "hora_scrapeo": "2026-12-28 22:19:26"
     }
   ]
 }
