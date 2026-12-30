@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T23:59:04.807860-04:00",
+  "generado": "2026-12-30T08:05:55.530128-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -323892,6 +323892,20 @@
       "fecha": "2026-12-29",
       "hora": "9:55PM",
       "hora_scrapeo": "2026-12-29 22:06:37"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Mañana 8AM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "49",
+        "88",
+        "01"
+      ],
+      "fecha_original": "30 diciembre",
+      "fecha": "2026-12-30",
+      "hora": "7:55AM",
+      "hora_scrapeo": "2026-12-30 08:05:55"
     }
   ]
 }
