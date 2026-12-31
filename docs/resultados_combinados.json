@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T20:06:56.916869-04:00",
+  "generado": "2026-12-30T20:24:07.757021-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -324270,6 +324270,20 @@
       "fecha": "2026-12-30",
       "hora": "7:55PM",
       "hora_scrapeo": "2026-12-30 20:06:56"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Georgia Tarde 8pm",
+      "img": "",
+      "numeros": [
+        "45",
+        "59",
+        "95"
+      ],
+      "fecha_original": "30 diciembre",
+      "fecha": "2026-12-30",
+      "hora": "7:50PM",
+      "hora_scrapeo": "2026-12-30 20:24:07"
     }
   ]
 }
