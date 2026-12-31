@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T19:28:49.360525-04:00",
+  "generado": "2026-12-31T19:38:43.198650-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -324662,6 +324662,20 @@
       "fecha": "2026-12-31",
       "hora": "6:55PM",
       "hora_scrapeo": "2026-12-31 19:19:52"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "King lottery Noche",
+      "img": "",
+      "numeros": [
+        "20",
+        "93",
+        "05"
+      ],
+      "fecha_original": "31 diciembre",
+      "fecha": "2026-12-31",
+      "hora": "7:25PM",
+      "hora_scrapeo": "2026-12-31 19:38:43"
     }
   ]
 }
