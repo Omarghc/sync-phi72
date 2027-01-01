@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T13:09:51.328921-04:00",
+  "generado": "2027-01-01T13:18:01.414227-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -324802,6 +324802,34 @@
       "fecha": "2027-01-01",
       "hora": "11:55AM",
       "hora_scrapeo": "2027-01-01 13:09:51"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Loteria Real Tarde",
+      "img": "",
+      "numeros": [
+        "07",
+        "54",
+        "75"
+      ],
+      "fecha_original": "01 enero",
+      "fecha": "2027-01-01",
+      "hora": "12:55PM",
+      "hora_scrapeo": "2027-01-01 13:18:01"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "La Primera Tarde",
+      "img": "",
+      "numeros": [
+        "15",
+        "33",
+        "44"
+      ],
+      "fecha_original": "01 enero",
+      "fecha": "2027-01-01",
+      "hora": "11:55AM",
+      "hora_scrapeo": "2027-01-01 13:18:01"
     }
   ]
 }
