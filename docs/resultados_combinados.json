@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T23:58:43.485687-04:00",
+  "generado": "2027-01-01T13:09:51.328921-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -324788,6 +324788,20 @@
       "fecha": "2026-12-31",
       "hora": "11:25PM",
       "hora_scrapeo": "2026-12-31 23:38:39"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Lotedom",
+      "img": "",
+      "numeros": [
+        "55",
+        "84",
+        "48"
+      ],
+      "fecha_original": "01 enero",
+      "fecha": "2027-01-01",
+      "hora": "11:55AM",
+      "hora_scrapeo": "2027-01-01 13:09:51"
     }
   ]
 }
