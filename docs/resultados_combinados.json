@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T21:01:11.872022-04:00",
+  "generado": "2026-12-31T21:08:07.136365-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -324732,6 +324732,20 @@
       "fecha": "2026-12-31",
       "hora": "7:50PM",
       "hora_scrapeo": "2026-12-31 20:17:33"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Noche 9:00PM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "10",
+        "08",
+        "23"
+      ],
+      "fecha_original": "31 diciembre",
+      "fecha": "2026-12-31",
+      "hora": "8:55PM",
+      "hora_scrapeo": "2026-12-31 21:08:06"
     }
   ]
 }
