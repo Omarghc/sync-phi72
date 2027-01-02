@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T09:07:27.157321-04:00",
+  "generado": "2027-01-02T09:18:10.462173-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -324914,6 +324914,20 @@
       "fecha": "2027-01-02",
       "hora": "7:55AM",
       "hora_scrapeo": "2027-01-02 08:16:41"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Anguila Mañana 9AM",
+      "img": "https://www.tusnumerosrd.com/images/loterias/anguila.svg",
+      "numeros": [
+        "81",
+        "78",
+        "30"
+      ],
+      "fecha_original": "02 enero",
+      "fecha": "2027-01-02",
+      "hora": "8:55AM",
+      "hora_scrapeo": "2027-01-02 09:18:10"
     }
   ]
 }
