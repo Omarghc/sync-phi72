@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T21:59:52.361237-04:00",
+  "generado": "2027-01-01T22:09:10.374470-04:00",
   "resultados": [
     {
       "fuente": "tusnumerosrd.com",
@@ -324858,6 +324858,20 @@
       "fecha": "2027-01-01",
       "hora": "3:25PM",
       "hora_scrapeo": "2027-01-01 18:40:04"
+    },
+    {
+      "fuente": "tusnumerosrd.com",
+      "loteria": "Real Noche 8PM",
+      "img": "",
+      "numeros": [
+        "52",
+        "40",
+        "13"
+      ],
+      "fecha_original": "01 enero",
+      "fecha": "2027-01-01",
+      "hora": "7:55PM",
+      "hora_scrapeo": "2027-01-01 22:09:10"
     }
   ]
 }
